@@ -1,0 +1,11 @@
+.setOpaque(false);
+.setBorder(BorderFactory.createEmptyBorder());
+.setContentAreaFilled(false);
+.setFocusPainted(false);
+
+.setOpaque(false);
+.setBorderPainted(false);
+.setContentAreaFilled(false);
+.setFocusPainted(false);
+
+.setImage(image.getImage().getScaledInstance(width, height, Image.SCALE_SMOOTH));
